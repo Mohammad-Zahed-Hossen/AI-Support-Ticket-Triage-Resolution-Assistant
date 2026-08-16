@@ -1,0 +1,42 @@
+[project]
+name = "ai-support-ticket-triage"
+version = "0.1.0"
+description = "AI-assisted support ticket triage, retrieval, and resolution drafting system."
+readme = "README.md"
+requires-python = ">=3.11,<3.13"
+authors = [
+    { name = "Mohammad Zahed Hossen" }
+]
+dependencies = [
+    "pandas",
+    "numpy",
+    "scikit-learn",
+    "matplotlib",
+    "seaborn",
+    "jupyter",
+]
+
+[dependency-groups]
+dev = [
+    "pytest",
+    "ruff",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I"]
+ignore = []
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
