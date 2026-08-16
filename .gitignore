@@ -56,3 +56,6 @@ artifacts/*
 *.bin
 *.onnx
 *.faiss
+
+# Local environment exclusions
+.python-version
